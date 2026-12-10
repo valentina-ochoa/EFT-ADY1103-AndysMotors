@@ -66,7 +66,7 @@ Cada corrida tiene su bitácora del incidente (`bitacora_incidente_*.csv`) y sus
 ## Cómo reproducir
 
 1. Clonar el repositorio del docente y desplegar la infraestructura desde `Casos/AndysMotors/infra` con `terraform init` y `terraform apply`.
-2. En la EC2 app, copiar la carpeta `monitoreo/`, crear un archivo `.env` con `GRAFANA_PASSWORD=<contraseña>` y ejecutar `sudo docker compose up -d`.
+2. En la EC2 app, copiar la carpeta `monitoreo/`, crear un archivo `.env` con `GRAFANA_PASSWORD=<PASSWORD>` y ejecutar `sudo docker compose up -d`.
 3. Copiar `cloudwatch/amazon-cloudwatch-agent.json` a la EC2 y cargarlo con:
    `sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl -a fetch-config -m ec2 -s -c file:/ruta/amazon-cloudwatch-agent.json`
 4. Ejecutar el script de simulación del docente y observar los dashboards y la alarma.
