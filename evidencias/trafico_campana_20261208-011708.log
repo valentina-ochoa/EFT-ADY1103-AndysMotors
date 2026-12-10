@@ -1,0 +1,163 @@
+================================================================
+ Generador de trafico - Andys Motors
+================================================================
+ Destino        : http://172.31.16.201
+ Duracion real  : 699s
+ Aceleracion    : x24  (4.7 horas simuladas)
+ Hora de inicio : 10.5
+ Peak           : 9 req/s
+================================================================
+ Corta con Ctrl+C en cualquier momento.
+
+  [    5s real | 10.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 59
+  [   10s real | 10.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 117
+  [   15s real | 10.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 176
+  [   20s real | 10.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 233
+  [   25s real | 10.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 297
+  [   30s real | 10.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 356
+  [   35s real | 10.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 416
+  [   40s real | 10.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 478
+  [   45s real | 10.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 536
+  [   50s real | 10.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 596
+  [   55s real | 10.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 660
+  [   60s real | 10.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 722
+  [   65s real | 10.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 785
+  [   70s real | 11.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 848
+  [   75s real | 11.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 908
+  [   81s real | 11.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 967
+  [   86s real | 11.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1026
+  [   91s real | 11.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1073
+  [   96s real | 11.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1138
+  [  101s real | 11.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1195
+  [  106s real | 11.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1255
+  [  111s real | 11.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1314
+  [  116s real | 11.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1370
+  [  121s real | 11.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1439
+  [  126s real | 11.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1500
+  [  131s real | 11.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1566
+  [  136s real | 11.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1626
+  [  141s real | 11.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1681
+  [  146s real | 11.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1742
+  [  151s real | 11.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1803
+  [  156s real | 11.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1866
+  [  161s real | 11.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1927
+  [  166s real | 11.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 1990
+  [  171s real | 11.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2051
+  [  176s real | 11.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2111
+  [  181s real | 11.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2171
+  [  186s real | 11.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2231
+  [  191s real | 11.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2288
+  [  196s real | 11.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2347
+  [  201s real | 11.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2409
+  [  206s real | 11.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2475
+  [  211s real | 11.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2530
+  [  216s real | 11.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2588
+  [  221s real | 12.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2655
+  [  227s real | 12.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2714
+  [  232s real | 12.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2778
+  [  237s real | 12.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2835
+  [  242s real | 12.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2891
+  [  247s real | 12.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 2953
+  [  252s real | 12.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3016
+  [  257s real | 12.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3073
+  [  262s real | 12.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3128
+  [  267s real | 12.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3190
+  [  272s real | 12.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3249
+  [  277s real | 12.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3315
+  [  282s real | 12.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3374
+  [  287s real | 12.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3435
+  [  292s real | 12.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3500
+  [  297s real | 12.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3557
+  [  302s real | 12.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3618
+  [  307s real | 12.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3683
+  [  312s real | 12.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3745
+  [  317s real | 12.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3802
+  [  322s real | 12.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3862
+  [  327s real | 12.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3919
+  [  332s real | 12.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 3980
+  [  337s real | 12.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4028
+  [  342s real | 12.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4090
+  [  347s real | 12.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4152
+  [  352s real | 12.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4215
+  [  357s real | 12.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4272
+  [  362s real | 12.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4334
+  [  368s real | 13.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4399
+  [  373s real | 13.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4456
+  [  378s real | 13.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4520
+  [  383s real | 13.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4581
+  [  388s real | 13.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4641
+  [  393s real | 13.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4700
+  [  398s real | 13.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4758
+  [  403s real | 13.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4819
+  [  408s real | 13.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4874
+  [  413s real | 13.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4936
+  [  418s real | 13.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 4997
+  [  423s real | 13.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5054
+  [  428s real | 13.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5116
+  [  433s real | 13.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5163
+  [  438s real | 13.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5228
+  [  443s real | 13.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5288
+  [  448s real | 13.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5347
+  [  453s real | 13.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5414
+  [  458s real | 13.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5472
+  [  463s real | 13.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5527
+  [  468s real | 13.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5579
+  [  473s real | 13.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5642
+  [  478s real | 13.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5711
+  [  483s real | 13.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5778
+  [  488s real | 13.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5842
+  [  493s real | 13.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5906
+  [  498s real | 13.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 5969
+  [  503s real | 13.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6037
+  [  508s real | 13.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6099
+  [  513s real | 13.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6165
+  [  519s real | 14.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6219
+  [  524s real | 14.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6283
+  [  529s real | 14.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6344
+  [  534s real | 14.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6406
+  [  539s real | 14.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6467
+  [  544s real | 14.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6530
+  [  549s real | 14.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6594
+  [  554s real | 14.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6650
+  [  559s real | 14.2 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6708
+  [  564s real | 14.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6769
+  [  569s real | 14.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6826
+  [  574s real | 14.3 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6891
+  [  579s real | 14.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 6959
+  [  584s real | 14.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7017
+  [  589s real | 14.4 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7076
+  [  594s real | 14.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7137
+  [  599s real | 14.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7194
+  [  604s real | 14.5 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7257
+  [  609s real | 14.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7315
+  [  614s real | 14.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7377
+  [  619s real | 14.6 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7433
+  [  624s real | 14.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7495
+  [  629s real | 14.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7565
+  [  634s real | 14.7 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7628
+  [  639s real | 14.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7689
+  [  644s real | 14.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7750
+  [  649s real | 14.8 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7805
+  [  654s real | 14.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7868
+  [  659s real | 14.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7925
+  [  665s real | 14.9 simulada] factor 1.00  ->   9.00 req/s   acumulado: 7985
+  [  670s real | 15.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 8047
+  [  675s real | 15.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 8111
+  [  680s real | 15.0 simulada] factor 1.00  ->   9.00 req/s   acumulado: 8173
+  [  685s real | 15.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 8234
+  [  690s real | 15.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 8297
+  [  695s real | 15.1 simulada] factor 1.00  ->   9.00 req/s   acumulado: 8353
+
+================================================================
+ Resumen por operacion y codigo de respuesta
+================================================================
+  agendar 201                     454
+  catalogo 200                   3703
+  contacto 201                    835
+  crm_cliente 201                 499
+  crm_oportunidades 200          1217
+  pago 201                        346
+  pago 402                         90
+  pago 502                          4
+  stock 200                      1257
+  TOTAL                          8405

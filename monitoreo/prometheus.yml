@@ -1,0 +1,41 @@
+# prometheus.yml - EFT ADY1103 AndysMotors
+# Prometheus corre con network_mode: host, por eso las plataformas
+# se leen en localhost (mismo servidor EC2 "app").
+
+global:
+  scrape_interval: 15s       # frecuencia de recolección de métricas
+  evaluation_interval: 15s   # frecuencia de evaluación de reglas
+
+scrape_configs:
+  # Prometheus se monitorea a sí mismo
+  - job_name: prometheus
+    static_configs:
+      - targets: ['localhost:9090']
+
+  # CPU, memoria, disco y red de la instancia EC2 (node_exporter)
+  - job_name: node
+    static_configs:
+      - targets: ['localhost:9100']
+
+  # Las 6 plataformas del caso exponen /metrics (RED + negocio)
+  - job_name: plataformas
+    metrics_path: /metrics
+    static_configs:
+      - targets: ['localhost:8081']
+        labels: { plataforma: web }
+      - targets: ['localhost:8082']
+        labels: { plataforma: stock }
+      - targets: ['localhost:8083']
+        labels: { plataforma: agenda }
+      - targets: ['localhost:8084']
+        labels: { plataforma: crm }
+      - targets: ['localhost:8085']
+        labels: { plataforma: pagos }
+      - targets: ['localhost:8086']
+        labels: { plataforma: gateway }
+
+  # HAProxy vive en la otra instancia (borde), por su IP privada
+  - job_name: haproxy
+    metrics_path: /metrics
+    static_configs:
+      - targets: ['172.31.16.201:8404']

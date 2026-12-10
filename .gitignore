@@ -1,0 +1,13 @@
+# Secretos y credenciales (repo publico)
+.env
+*.env
+*.pem
+*.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+credentials
+.aws/
+
+# Copia duplicada de monitoreo (ya esta en monitoreo/)
+prometheus/
