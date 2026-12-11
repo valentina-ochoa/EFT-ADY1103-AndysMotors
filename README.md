@@ -482,7 +482,7 @@ Se construyeron **tres dashboards en Grafana**, organizados en carpeta con etiqu
 
 #### Evidencia dinámica (video)
 
-El comportamiento en vivo de los tres dashboards durante el incidente simulado (Infraestructura, Negocio y Costos y Pérdidas reaccionando a cada falla) está grabado en video, disponible en la carpeta [`evidencias/video/`](evidencias/video/) del repositorio.
+El comportamiento en vivo de los tres dashboards durante el incidente simulado (Infraestructura, Negocio y Costos y Pérdidas reaccionando a cada falla) está grabado en video (por su peso, 145 MB, no se incluye en el repositorio): **[Ver video en Google Drive](https://drive.google.com/file/d/16OCQM0Nm9mGooDk8a9ErfRLidHtSbvzx/view?usp=sharing)**.
 
 #### Evidencias estáticas: el mismo incidente, tres miradas
 
@@ -555,7 +555,6 @@ EFT-ADY1103-AndysMotors/
     │   ├── grafana/                   ← Prometheus, PromQL, 3 dashboards
     │   ├── finops/                    ← Cost Explorer, presupuesto, calculadora, tags
     │   └── tags_recursos.txt          ← auditoría de etiquetas (AWS CLI)
-    └── video/                         ← grabación de los 3 dashboards durante la simulación
 ```
 
 **Pasos para reproducir** (sobre la EC2 `app` desplegada con Terraform):

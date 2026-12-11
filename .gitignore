@@ -11,3 +11,4 @@ credentials
 
 # Copia duplicada de monitoreo (ya esta en monitoreo/)
 prometheus/
+evidencias/video/
