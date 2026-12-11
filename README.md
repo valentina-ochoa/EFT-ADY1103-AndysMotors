@@ -559,6 +559,7 @@ EFT-ADY1103-AndysMotors/
 
 **Pasos para reproducir** (sobre la EC2 `app` desplegada con Terraform):
 
+0. Desplegar la infraestructura (instancias `borde` y `app`) con el código Terraform del repositorio de la asignatura: <https://github.com/asanchezo-duoc/ADY1103-Activities>. Los archivos de estado y variables (`*.tfstate`, `*.tfvars`) no se versionan en este repositorio por contener datos del entorno.
 1. Copiar `monitoreo/` a la EC2 y crear `.env` con `GRAFANA_PASSWORD=<clave>` (no se versiona).
 2. Levantar el stack: `sudo docker compose up -d` (en `monitoreo/`). Verificar con `sudo docker compose ps`.
 3. Instalar el CloudWatch Agent y cargar `cloudwatch/amazon-cloudwatch-agent.json` con `amazon-cloudwatch-agent-ctl` (`fetch-config`).
