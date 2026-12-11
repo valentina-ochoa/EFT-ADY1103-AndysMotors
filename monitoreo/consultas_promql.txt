@@ -1,0 +1,22 @@
+# consultas_promql.txt - Consultas PromQL del EFT ADY1103 (AndysMotors)
+# Se ejecutaron en la consola de Prometheus (http://<IP-EC2-app>:9090) y sirven de base
+# para los paneles de Grafana. Evidencia en evidencias/capturas/grafana/.
+
+# 1) Salud de la recoleccion: cuantos targets estan arriba.
+#    Esperado: 9 (prometheus, node, 6 plataformas, haproxy).  Evidencia: grafana-02
+sum(up)
+
+# 2) CPU de la instancia EC2 app (%): 100 menos el porcentaje de tiempo en idle,
+#    promediado entre los nucleos, con ventana de 1 minuto.
+#    Reposo ~4,6 %; durante el incidente llega a ~14,5 %.  Evidencia: grafana-03, grafana-14
+100 - (avg(rate(node_cpu_seconds_total{mode="idle"}[1m])) * 100)
+
+# 3) Memoria RAM usada (%): complemento de la memoria disponible sobre la total.
+#    ~29,6 % en reposo.  Evidencia: grafana-04, grafana-21
+100 * (1 - (node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes))
+
+# 4) Latencia p95 por plataforma (segundos): agrega los buckets del histograma HTTP
+#    por servicio para aislar QUE plataforma degrada.
+#    Reposo ~4,75 ms; en el incidente gateway/pagos superan el SLA de 3 s (~9 s).
+#    Evidencia: grafana-05, grafana-15
+histogram_quantile(0.95, sum by (le, servicio) (rate(http_request_duration_seconds_bucket[1m])))
